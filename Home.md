@@ -23,3 +23,5 @@ Githubissa normaalit Markdown-kielen ylä- ja alaindeksit eivät toimi, vaan ne 
 Huoneen pinta-ala on 25 m<sup>2</sup>
 
 H<sub>2</sub>O on veden kemiallinen kaava.
+
+> bulb: kätevä tapa tuottaa koodia on varastaa se kaverilta tai pistää Github Copilot varstamaan se. Näin saa tehdä!
