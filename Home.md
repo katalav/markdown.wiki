@@ -15,3 +15,11 @@ näin teet Taulukon
 |---|---|
 arvo 1 | arvo 2
 arvo A | arvo B
+
+# HTML-tagit
+Markdown-koodin joukkoon voi myös kirjoittaa **HTML-koodia (Hyber Text Markup Language)**
+Githubissa normaalit Markdown-kielen ylä- ja alaindeksit eivät toimi, vaan ne pitää korvata HTML- tageilla, esim:
+
+Huoneen pinta-ala on 25 m<sup>2</sup>
+
+H<sub>2</sub>O on veden kemiallinen kaava.
