@@ -1,4 +1,4 @@
-(risuaita) # Markdown-kieli
+# Markdown-kieli
 markdown-kielen avulla voidaan luoda dokumetteja, joka sisältävät tekstejä, kuvia ja hyberlinkkejä. muotoilu perustuu yksinkertaisiin muotoilumerkkeihin eli tageihin. kielen avulla tehtyjä dogumentteja voi upottaa **Web-sivuille** (kaksi tähteä*) Myös suosittu ilmainen muistiinpanosovellus **Obsidian** perustuu Markdown-kieleen.
 
 #Powershell-oikeudet 
